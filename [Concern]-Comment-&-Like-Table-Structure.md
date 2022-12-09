@@ -7,4 +7,5 @@ ERD를 설계할 때 댓글-대댓글, 게시글좋아요-댓글좋아요 테이
   
 ## Comment & Like Table Structure
 Comment : 댓글과 대댓글 테이블을 분리하여 관리하기로 하였다.
+
 Like : 계층(level)을 두어 관리하기로 하였다.
