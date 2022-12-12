@@ -1,0 +1,2 @@
+unknown table 
+dbms: mysql (ver. 8.0.28) case sensitivity: plain=exact, delimited=exact driver: mysql connector/j (ver. mysql-connector-java-8.0.25 (revision: 08be9e9b4cba6aa115f9b27b215887af40b159e0), jdbc4.2) [42000][1049] unknown database 'finalproject’
