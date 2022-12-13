@@ -22,7 +22,7 @@
 ```
 
 ## ✨ Validating Category & Sort
-category와 sort의 경우 Enum으로 validation을 진행하였다.
+category와 sort의 경우 Enum으로 관리하여 Enum 검증 어노테이션을 만들어 validation을 진행하였다.
 
 ```java
 @NoArgsConstructor
