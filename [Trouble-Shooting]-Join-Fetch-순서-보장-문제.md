@@ -1,4 +1,4 @@
-`문제상황` : OneToMany 관계의 테이블을 fetch Join 을 한 상태에서 queryDsl의 Distinct 를 사용할 시 Many의 List 순서가 보장이 안되는 문제가 발생 (Order by 및 where절과 함께 사용 될 경우)
+`문제상황` : OneToMany 관계의 테이블을 fetch Join 을 한 상태에서 queryDsl의 Distinct 를 Order By, Where 절과 함께 사용하여 조회할 때 Many의 List 순서가 보장이 안되는 문제가 발생
 
 `해결방안` : 
 
